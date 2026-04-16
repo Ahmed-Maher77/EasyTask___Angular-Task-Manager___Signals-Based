@@ -1,0 +1,4 @@
+<button (click)="onSelectUser(selectedUser().id)">
+  <img [attr.src]="imagePath()" [alt]="selectedUser().name + '\'s Picture'" />
+  <span>{{ selectedUser().name }}</span>
+</button>
