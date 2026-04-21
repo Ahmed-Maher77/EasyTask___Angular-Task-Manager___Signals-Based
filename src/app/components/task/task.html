@@ -1,1 +1,18 @@
-<p>task works!</p>
+<app-card>
+  <article class="task-card">
+    <div class="task-header">
+      <h2 class="task-title" [class.completed-title]="taskData().completed">{{ taskData().title }}</h2>
+      <button class="complete-btn square" title="Mark as complete" (click)="onComplete(taskData().id)">
+        <span class="checkbox-visual" [class.checked]="taskData().completed">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" [attr.stroke]="taskData().completed ? '#18181b' : '#4f378b'" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 10 18 4 12" />
+          </svg>
+        </span>
+      </button>
+    </div>
+    <p class="task-summary">{{ taskData().summary }}</p>
+    <div class="task-footer">
+      <time class="task-date">Due: {{ taskData().dueDate | date }}</time>
+    </div>
+  </article>
+</app-card>

@@ -1,0 +1,22 @@
+<div id="tasks-container">
+    <ul>
+      <h3><span>Ongoing Tasks ({{ ongoingTasks().length }})</span></h3>
+      @for (t of ongoingTasks(); track t.id) {
+          <li>
+            <app-task [taskData]="t" />
+          </li>
+      } @empty {
+        <p class="no-tasks">No Ongoing Tasks Yet!</p>
+      }
+      </ul>
+    <ul>
+      <h3><span>Completed Tasks ({{ completedTasks().length }})</span></h3>
+      @for (t of completedTasks(); track t.id) {
+          <li>
+            <app-task [taskData]="t" />
+          </li>
+      } @empty {
+        <p class="no-tasks">No Completed Tasks Yet!</p>
+      }
+      </ul>
+  </div>

@@ -3,9 +3,9 @@ const DUMMY_TASKS = [
     id: 't1',
     userId: 'u1',
     title: 'Master Angular',
-    summary:
-      'Learn all the basic and advanced features of Angular & how to apply them.',
+    summary: 'Learn all the basic and advanced features of Angular & how to apply them.',
     dueDate: '2025-12-31',
+    completed: false,
   },
   {
     id: 't2',
@@ -13,13 +13,48 @@ const DUMMY_TASKS = [
     title: 'Build first prototype',
     summary: 'Build a first prototype of the online shop website',
     dueDate: '2024-05-31',
+    completed: true,
   },
   {
     id: 't3',
     userId: 'u3',
     title: 'Prepare issue template',
-    summary:
-      'Prepare and describe an issue template which will help with project management',
+    summary: 'Prepare and describe an issue template which will help with project management',
     dueDate: '2024-06-15',
+    completed: false,
   },
-]
+  {
+    id: 't4',
+    userId: 'u5',
+    title: 'Design marketing materials',
+    summary: 'Create flyers and banners for the upcoming campaign.',
+    dueDate: '2024-07-10',
+    completed: false,
+  },
+  {
+    id: 't5',
+    userId: 'u5',
+    title: 'Schedule team meeting',
+    summary: 'Organize a meeting to discuss project milestones.',
+    dueDate: '2024-07-15',
+    completed: false,
+  },
+  {
+    id: 't6',
+    userId: 'u6',
+    title: 'Update documentation',
+    summary: 'Revise and update the user manual for the new release.',
+    dueDate: '2024-08-01',
+    completed: false,
+  },
+  {
+    id: 't7',
+    userId: 'u6',
+    title: 'Test new features',
+    summary: 'Perform QA testing on the latest features before deployment.',
+    dueDate: '2024-08-05',
+    completed: false,
+  },
+];
+
+export default DUMMY_TASKS;

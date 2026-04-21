@@ -1,4 +1,6 @@
-<button (click)="onSelectUser(selectedUser().id)">
-  <img [attr.src]="imagePath()" [alt]="selectedUser().name + '\'s Picture'" />
-  <span>{{ selectedUser().name }}</span>
-</button>
+<app-card>
+  <button (click)="onSelect()" [class]="isActive()? 'active' : ''">
+    <img [attr.src]="imagePath()" [alt]="'userData().name\'s Picture'" />
+    <span>{{ userData().name }}</span>
+  </button>
+</app-card>

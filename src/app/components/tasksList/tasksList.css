@@ -1,0 +1,90 @@
+#tasks {
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #3a2c54;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 0.9rem;
+  width: 60%;
+  text-wrap: balance;
+}
+
+menu {
+  margin: 0;
+  padding: 0;
+}
+
+
+.add-task-fab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: inherit;
+  cursor: pointer;
+  background: linear-gradient(90deg, #3e2f5a 60%, #3b3256 100%);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.45rem 1.1rem 0.45rem 0.7rem;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+.add-task-fab svg {
+  margin-right: 0.2rem;
+  display: inline-block;
+}
+.add-task-fab:hover,
+.add-task-fab:focus {
+    background: linear-gradient(90deg, #41325e 60%, #49346e 100%);
+}
+
+ul {
+  list-style: none;
+  margin: 0rem 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 60vh;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #9965dd #3a2c54;
+}
+
+ul::-webkit-scrollbar {
+  width: 8px;
+  background: #3a2c54;
+  border-radius: 8px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #9965dd;
+  border-radius: 8px;
+  min-height: 24px;
+}
+
+ul::-webkit-scrollbar-thumb:hover {
+  background: #a565dd;
+}
+
+
+@media (min-width: 768px) {
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  menu {
+    width: auto;
+  }
+}

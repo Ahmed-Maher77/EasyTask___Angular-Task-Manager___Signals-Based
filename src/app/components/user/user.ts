@@ -1,33 +1,28 @@
-import { Component, signal, computed } from '@angular/core';
-import { DUMMY_USERS } from '../../../assets/data/dummy-users';
+import { Component, computed, effect, input, output, Output, EventEmitter } from '@angular/core';
+import { type IUser } from './user.model';
+import { Card } from "../../shared/card/card";
 
-interface IUser {
-  id: string;
-  name: string;
-  avatar: string;
-}
-
-const randomIndex = Math.floor(Math.random() * DUMMY_USERS.length);
 
 @Component({
   selector: 'app-user',
-  imports: [],
+  imports: [Card],
   templateUrl: './user.html',
   styleUrl: './user.css',
 })
 
 
 export class User {
-  selectedUser = signal(DUMMY_USERS[randomIndex]);
-  imagePath = computed(() => 'assets/users/' + this.selectedUser().avatar);
+  userData = input.required<IUser>();
+  idx = input<number>();
+  isActive = input<boolean>();
+  imagePath = computed(() => `assets/users/${this.userData()?.avatar}`);
 
-  onSelectUser(userId: string) {
-    console.log(`user with id: ${userId} => is active`);
-    let randomIndexNew;
-    do {
-      randomIndexNew = Math.floor(Math.random() * DUMMY_USERS.length);
-      this.selectedUser.set(DUMMY_USERS[randomIndexNew]);
-    } while (randomIndex === randomIndexNew);
+  select = output<string>();
+  // OR:  @Output() select = new EventEmitter<string>();
+  // OR:  onSelectUser = input<(i: number) => void>();
+
+  onSelect() {
+    // this.onSelectUser()?.(this.idx()!);
+    this.select.emit(this.userData().id);
   }
-
 }
