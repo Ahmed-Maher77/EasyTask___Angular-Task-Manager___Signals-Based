@@ -2,6 +2,16 @@
 
 A modern, professional single-page application (SPA) for task management, built with Angular 19 and leveraging Signals for robust, reactive state management. EasyTask enables users to organize tasks per user, create and manage tasks via modal dialogs, and track completion with real-time UI updates. The application is architected for maintainability, scalability, and a seamless user experience, following strict unidirectional data flow and a modular component structure—no NgRx or legacy two-way binding required.
 
+
+---
+
+## 📸 Website Preview
+
+<img src="https://github.com/user-attachments/assets/341c9c08-6434-41ad-a664-3d7a01bb3f67" alt="website preview - Demo - UI Mockup" width="400">
+
+
+---
+
 ## 🔥 Key Features
 
 - **Per-user task boards**: Organize and view tasks by user for clear accountability and focus.
